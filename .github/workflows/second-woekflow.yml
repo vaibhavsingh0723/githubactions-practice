@@ -7,7 +7,7 @@ jobs:
       - name: "welcome"
         run: echo "welcome to the code step by step"
   bye-job:
-  runs-on: ubuntu-latest
-  steps:
-    - name: "good bye!!"
-      run: echo "good bye guysss!!"
+    runs-on: ubuntu-latest
+    steps:
+      - name: "byee"
+        run: echo "good bye guysss!!"
